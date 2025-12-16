@@ -1,0 +1,25 @@
+# Gitignore for PlayPal project
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/venv/
+**/.venv/
+**/db.sqlite3
+**/media/
+**/migrations/*.pyc
+
+# Node
+**/node_modules/
+**/dist/
+**/.env
+**/.env.local
+**/package-lock.json
+
+# Docker
+**/.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
